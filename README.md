@@ -1,0 +1,2 @@
+# aikindo-charter
+Aikindo Charter
